@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "291357819425",
+    "project_id": "education-3b020",
+    "storage_bucket": "education-3b020.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:291357819425:android:b3f03c70df64fe6eed9960",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAN0yDTMsXyIMuNDwpn5oWBi7Q4PpR-x6A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

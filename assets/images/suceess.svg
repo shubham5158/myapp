@@ -1,0 +1,24 @@
+<svg width="186" height="183" viewBox="0 0 186 183" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="62.5" cy="178.896" rx="3.5" ry="3.54751" fill="#00A0B2" fill-opacity="0.7"/>
+<ellipse cx="122" cy="173.321" rx="1" ry="1.01357" fill="#00A0B2" fill-opacity="0.7"/>
+<ellipse cx="10" cy="134.805" rx="5" ry="5.06787" fill="#00A0B2" fill-opacity="0.7"/>
+<ellipse cx="178.5" cy="27.8733" rx="7.5" ry="7.60181" fill="#00A0B2" fill-opacity="0.7"/>
+<ellipse cx="93.5" cy="91.7285" rx="70.5" ry="71.457" fill="url(#paint0_linear_2180_1662)"/>
+<ellipse cx="165.5" cy="162.678" rx="2.5" ry="2.53394" fill="#00A0B2" fill-opacity="0.7"/>
+<ellipse cx="170.5" cy="112" rx="2.5" ry="2.53394" fill="#00A0B2" fill-opacity="0.7"/>
+<ellipse cx="1" cy="76.0185" rx="1" ry="1.01357" fill="#FF4D67" fill-opacity="0.7"/>
+<g clip-path="url(#clip0_2180_1662)">
+<path d="M93.5001 67.8242C79.9301 67.8242 68.9167 78.9871 68.9167 92.7413C68.9167 106.495 79.9301 117.658 93.5001 117.658C107.07 117.658 118.083 106.495 118.083 92.7413C118.083 78.9871 107.07 67.8242 93.5001 67.8242ZM86.838 103.431L78.0126 94.4855C77.0538 93.5137 77.0538 91.9439 78.0126 90.9722C78.9713 90.0004 80.5201 90.0004 81.4788 90.9722L88.5834 98.1483L105.497 81.0053C106.455 80.0336 108.004 80.0336 108.963 81.0053C109.922 81.9771 109.922 83.5469 108.963 84.5186L90.3042 103.431C89.3701 104.402 87.7967 104.402 86.838 103.431Z" fill="white"/>
+</g>
+<ellipse cx="106.5" cy="4.56128" rx="2.5" ry="2.53394" fill="#00A0B2" fill-opacity="0.7"/>
+<ellipse cx="20" cy="10.1357" rx="10" ry="10.1357" fill="#00A0B2" fill-opacity="0.7"/>
+<defs>
+<linearGradient id="paint0_linear_2180_1662" x1="164" y1="163.533" x2="21.099" y2="22.5455" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00A0B2"/>
+<stop offset="1" stop-color="#00A0B2"/>
+</linearGradient>
+<clipPath id="clip0_2180_1662">
+<rect width="59" height="59.8009" fill="white" transform="translate(64 62.8418)"/>
+</clipPath>
+</defs>
+</svg>
